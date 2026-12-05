@@ -63,7 +63,7 @@ export default function AboutMe() {
           </Link>
         </div>
         <div className="text-2xl sm:text-4xl text-category2 font-black mt-4 sm:mt-6 z-10">
-          Hi, I'm
+          {`Hi, I'm`}
         </div>
         <Image
           className="w-52 sm:w-72 mt-2 sm:mt-4 animate-sectionTitleShaking z-10"
