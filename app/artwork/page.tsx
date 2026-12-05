@@ -81,7 +81,7 @@ export default function Blog() {
       </div>
 
       {isPopupOpen && (
-        <div className="fixed top-1/2 left-1/2 z-50 -translate-x-1/2 -translate-y-1/2 bg-category1 px-6 py-4 rounded-3xl flex flex-col w-1/4">
+        <div className="fixed top-1/2 left-1/2 z-50 -translate-x-1/2 -translate-y-1/2 bg-category1 px-6 py-4 rounded-3xl flex flex-col w-1/2 min-w-[300px] md:w-1/4">
           <p className="text-sm sm:text-base font-medium mt-4 text-white text-left">
             {`디자이너로 재직 당시 작업한 프로젝트들을 모아둔 공간입니다.`}
           </p>
@@ -93,7 +93,7 @@ export default function Blog() {
           </p>
           <button
             type="button"
-            className="rounded-sm bg-category2 text-sm text-category4 transition w-fit p-1 mt-4 text-black pl-4 pr-4 hover:bg-category4 "
+            className="rounded-sm bg-category2 text-sm text-black transition w-fit p-1 mt-4 text-black pl-4 pr-4 hover:bg-category4 "
             aria-label="팝업 닫기"
             onClick={() => setIsPopupOpen(false)}
           >
