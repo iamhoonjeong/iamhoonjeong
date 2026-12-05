@@ -91,7 +91,7 @@ export default function Career() {
   ];
 
   return (
-    <main className="overflow-hidden animate-fadeIn">
+    <main className="overflow-hidden">
       <Header categoryOrder="category3" title="CAREER" />
       <div className="flex justify-center bg-category4 pt-6">
         <Link

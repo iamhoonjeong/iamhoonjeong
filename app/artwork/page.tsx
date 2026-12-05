@@ -20,7 +20,7 @@ export default function Blog() {
   }, [isPopupOpen]);
 
   return (
-    <main className="overflow-hidden animate-fadeIn text-center pb-24 bg-category1">
+    <main className="overflow-hidden text-center pb-24 bg-category1">
       <Header categoryOrder="category4" title="ARTWORK" />
       <div className="flex justify-center bg-category1 pt-6">
         <Link

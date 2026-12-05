@@ -37,7 +37,7 @@ export default function AboutMe() {
   }
 
   return (
-    <main className="overflow-hidden animate-fadeIn text-center">
+    <main className="overflow-hidden text-center">
       <Header categoryOrder="category2" title="ABOUT ME" />
       <section className="w-full flex flex-col items-center bg-category3 pt-6 pb-16 sm:pb-24 overflow-hidden">
         <div className="flex z-10">
