@@ -1,18 +1,20 @@
-import type { Metadata } from 'next';
-import './globals.css';
-import { Montserrat } from 'next/font/google';
+import type { Metadata } from "next";
+import "./globals.css";
+import { Montserrat } from "next/font/google";
 
 const notoSans = Montserrat({
-  style: 'normal',
-  subsets: ['latin'],
-  variable: '--font-noto-sans',
-  weight: ['300', '500', '700', '900'],
+  style: "normal",
+  subsets: ["latin"],
+  variable: "--font-noto-sans",
+  weight: ["300", "500", "700", "900"],
 });
 
 export const metadata: Metadata = {
   title: `IAMHOONJEONG`,
   description: `WELCOME TO THE HOON JEONG'S PERSONAL SITE`,
-  authors: [{ name: `Hoon Jeong`, url: `https://www.linkedin.com/in/iamhoonjeong/` }],
+  authors: [
+    { name: `Hoon Jeong`, url: `https://www.linkedin.com/in/iamhoonjeong/` },
+  ],
 };
 
 export default function RootLayout({
