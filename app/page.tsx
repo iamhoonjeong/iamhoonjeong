@@ -23,7 +23,10 @@ export default function Home() {
 
   useEffect(() => {
     setIsMobile(detectMobile());
-  }, []);
+    router.prefetch("/about-me");
+    router.prefetch("/career");
+    router.prefetch("/artwork");
+  }, [router]);
 
   if (isMobile === null) return;
   return (

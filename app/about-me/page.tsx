@@ -1,9 +1,11 @@
 "use client";
 import { useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import Image from "next/image";
-import ReactPlayer from "react-player";
 import Header from "@/src/ui/Header";
+
+const ReactPlayer = dynamic(() => import("react-player"), { ssr: false });
 
 export default function AboutMe() {
   const circleRef = useRef<HTMLDivElement>(null);
