@@ -24,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <link rel="icon" href="/favicon.ico" sizes="any" />
+      <link rel="icon" href="/favicon.png" sizes="any" />
       <body className={`${notoSans.className} antialiased`}>{children}</body>
     </html>
   );
