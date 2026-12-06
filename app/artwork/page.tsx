@@ -83,10 +83,10 @@ export default function Blog() {
       {isPopupOpen && (
         <div className="fixed top-1/2 left-1/2 z-50 -translate-x-1/2 -translate-y-1/2 bg-category1 px-6 py-4 rounded-3xl flex flex-col w-1/2 min-w-[300px] md:w-1/4">
           <p className="text-sm sm:text-base font-medium mt-4 text-white text-left">
-            {`디자이너로 재직 당시 작업한 프로젝트들을 모아둔 공간입니다.`}
+            {`개발자가 되기 전, 디자이너로 재직 당시 작업한 프로젝트들을 모아둔 공간입니다.`}
           </p>
           <p className="text-sm sm:text-base font-medium mt-4 text-white text-left">
-            {`하이 컨셉부터 제품 상세페이지까지, 기획한 의도를 사용자에게 정확히 전달하는 것이 제 첫 번째 원칙입니다. 디자인이 생각을 전하는 매체로서 어떻게 쓰였는지 살펴봐 주세요.`}
+            {`하이 콘셉트부터 제품 상세 페이지까지, 기획한 의도를 사용자에게 정확히 전달하는 것이 제 첫 번째 원칙입니다. 디자인이 생각을 전하는 매체로서 어떻게 쓰였는지 살펴봐 주세요.`}
           </p>
           <p className="text-sm sm:text-base font-medium mt-4 text-white text-left">
             {`기술 역시 디자인처럼, 명확한 전달을 위해 치밀하게 계획되어야 한다고 생각합니다.`}
